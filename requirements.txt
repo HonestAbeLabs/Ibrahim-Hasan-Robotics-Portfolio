@@ -1,0 +1,3 @@
+# Software-only tests and camera-image processing. Hardware packages are described
+# in projects/scoutdog/README.md and must match the installed Pi environment.
+Pillow>=10,<14
